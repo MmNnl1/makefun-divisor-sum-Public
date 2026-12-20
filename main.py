@@ -1,4 +1,5 @@
 import sys,os,glob,random,math
+random.seed(42)
 def is_probable_prime(n):
     if n<2:return False
     small=[2,3,5,7,11,13,17,19,23,29,31,37]
